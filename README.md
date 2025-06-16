@@ -121,7 +121,7 @@ This project is licensed under the MIT License.
 ## 📞 Contact
 For any questions or feedback:
 - Email: nikzmishra@gmail.com
-- Youtube: [Your Channel](https://www.youtube.com/@DataScienceSensei/videos)
+- Youtube: [Your Channel](https://www.youtube.com/@NeuralArc00/videos)
 
 ---
 **⭐ If you found this project helpful, give it a star! ⭐**
